@@ -133,7 +133,7 @@ function LoginPage() {
           {/* Features Text */}
           <div className="text-center z-10">
             <h3 className="mb-4 text-lg font-medium tracking-wide text-white drop-shadow-sm">
-              Welcome Back to Chatify
+              Welcome Back to ChatHive
             </h3>
             <div className="flex justify-center gap-2 flex-wrap">
               <span className="px-3 py-1 text-[11px] font-semibold rounded-full bg-slate-900/60 text-orange-400 border border-orange-500/30 shadow-sm backdrop-blur-md">

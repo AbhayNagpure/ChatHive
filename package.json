@@ -1,5 +1,5 @@
 {
-  "name": "chatify-app",
+  "name": "chatHive",
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
@@ -8,15 +8,15 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/AbhayNagpure/chatify.git"
+    "url": "git+https://github.com/AbhayNagpure/ChatHive.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/AbhayNagpure/chatify/issues"
+    "url": "https://github.com/AbhayNagpure/ChatHive/issues"
   },
-  "homepage": "https://github.com/AbhayNagpure/chatify#readme",
+  "homepage": "https://github.com/AbhayNagpure/ChatHive#readme",
   "description": ""
 }

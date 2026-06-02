@@ -9,7 +9,7 @@ const emailNotification = async (name, email, clientURL) => {
         await resend.emails.send({
         from: 'onboarding@resend.dev',
         to: 'tilakchandnagpure1980@gmail.com', // Force recipient to the verified test email so sandbox never fails
-        subject: 'Welcome to Chatify, The protected chat platform',
+        subject: 'Welcome to ChatHive, The protected chat platform',
         html: createWelcomeEmailTemplate(name, clientURL || 'http://localhost:5173')
         });
         

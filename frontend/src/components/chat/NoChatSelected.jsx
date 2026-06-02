@@ -24,7 +24,7 @@ function NoChatSelected() {
       </div>
 
       <h3 className="text-lg font-semibold text-white mb-1.5">
-        Welcome to Chatify
+        Welcome to ChatHive
       </h3>
       <p className="text-sm text-slate-500 text-center max-w-[260px]">
         Select a conversation from the sidebar to start chatting

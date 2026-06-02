@@ -28,7 +28,7 @@ function SidebarHeader({
   return (
     <div className="p-4 pb-3">
       <div className="flex items-center justify-between mb-4">
-        <h2 className="text-lg font-bold text-white tracking-tight">Chatify</h2>
+        <h2 className="text-lg font-bold text-white tracking-tight">ChatHive</h2>
         <div className="flex items-center gap-2">
           {/* Sound Toggle */}
           <button 
